@@ -9,7 +9,7 @@ description = "Configuration-first stock prediction and trading intelligence res
 readme = "README.md"
 requires-python = ">=3.11.5"
 dependencies = [
-    "fastapi>=0.166.0",
+    "fastapi>=0.168.3",
     "httpx>=0.29.0",
     "numpy>=1.26",
     "pandas>=3.1.2",
@@ -20,7 +20,7 @@ dependencies = [
     "statsmodels>=0.15.0",
     "streamlit>=1.68.0",
     "uvicorn[standard]>=0.54.0",
-    "yfinance>=1.8.0",
+    "yfinance>=1.9.0",
 ]
 
 [dependency-groups]
